@@ -1,0 +1,26 @@
+# Placeholder Images
+
+This folder contains placeholder image files. Replace these with your actual images:
+
+## Required Images
+
+### Hero Section
+- `hero/profile.jpg` - Your professional profile photo
+
+### About Section
+- `about/professional.jpg` - Professional photo for about section
+
+### Projects Section
+- `projects/hriday.jpg` - HRIDAY project screenshot
+- `projects/sulabh.jpg` - SULABH project screenshot
+- `projects/srmfit.jpg` - SRMFIT project screenshot
+- `projects/inknation.jpg` - InkNation project screenshot
+
+## Image Specifications
+
+- **Hero Image**: Portrait orientation, recommended size: 800x1000px
+- **About Image**: Landscape orientation, recommended size: 1200x800px
+- **Project Images**: Landscape orientation, recommended size: 1200x675px (16:9 ratio)
+
+All images will gracefully hide if not found, so you can add them gradually.
+

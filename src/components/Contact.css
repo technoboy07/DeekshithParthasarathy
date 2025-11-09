@@ -1,0 +1,51 @@
+.contact {
+  position: relative;
+  padding-bottom: 150px;
+}
+
+.contact-content {
+  max-width: 800px;
+  margin-top: 60px;
+}
+
+.contact-text {
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-bottom: 50px;
+  font-weight: 300;
+}
+
+.contact-cta {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cta-link {
+  padding: 18px 40px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border: 1px solid var(--text-primary);
+  color: var(--text-primary);
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.cta-link:hover {
+  background: var(--text-primary);
+  color: var(--bg-primary);
+}
+
+@media (max-width: 768px) {
+  .contact-cta {
+    flex-direction: column;
+  }
+
+  .cta-link {
+    text-align: center;
+  }
+}
+
